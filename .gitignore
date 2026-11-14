@@ -23,6 +23,18 @@
 # misc
 .DS_Store
 *.pem
+*.key
+*.cert
+*.crt
+*.pfx
+Thumbs.db
+ehthumbs.db
+
+# editor & IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
 
 # debug
 npm-debug.log*
@@ -39,3 +51,17 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# prototypes & non-production experiments
+src/components/avatar/
+src/components/CinematicBackground.tsx
+src/components/DisintegrationCanvas.tsx
+
+# design previews & non-production assets
+public/mockup-preview.html
+public/images/projects/nivaran-preview.jpg
+public/images/yash-original.jpeg
+public/images/yash-portrait-clean.jpeg
+public/images/yash-portrait-full.jpeg
+public/images/yash-portrait-headshot.jpeg
+public/images/yash-dot-matrix.jpeg

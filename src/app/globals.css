@@ -1,8 +1,23 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'NDot';
+  src: url('/fonts/Doto-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #050505;
+  --foreground: #f4f4f5;
+  --card-bg: #09090b;
+  --card-border: rgba(255, 255, 255, 0.1);
+  --silver-bright: #ffffff;
+  --silver-mid: #d4d4d8;
+  --silver-muted: #71717a;
+  --graphite-deep: #18181b;
+  --graphite-dark: #121214;
 }
 
 @theme inline {
@@ -10,17 +25,163 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-space-grotesk);
+  --font-ndot: 'NDot', var(--font-geist-mono), monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.font-ndot {
+  font-family: 'NDot', var(--font-geist-mono), monospace;
+  letter-spacing: 0.08em;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #050505;
+  color: #f4f4f5;
+  scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #050505;
+  color: #f4f4f5;
+  overflow-x: hidden;
+  selection-background-color: #ffffff;
+  selection-color: #000000;
+  /* Authentic Nothing Visible Circular Dot Grid */
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.11) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+::selection {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+/* Authentic Nothing-inspired Dot-Matrix Background Patterns */
+.bg-nothing-grid {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.14) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+.bg-dot-matrix-fine {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.bg-dot-matrix-grid {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.18) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+.bg-dot-matrix-sparse {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Dotted Separator Line */
+.dotted-divider {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.25) 30%, rgba(255, 255, 255, 0) 0%);
+  background-position: bottom;
+  background-size: 8px 1px;
+  background-repeat: repeat-x;
+}
+
+/* Metallic Monochromatic Text Sheen (Zero Blue/Cyan) */
+.text-metallic-silver {
+  background: linear-gradient(180deg, #ffffff 0%, #d4d4d8 50%, #71717a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-chrome {
+  background: linear-gradient(135deg, #ffffff 10%, #e4e4e7 45%, #a1a1aa 85%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Dot-Matrix Badge & Micro-Rail Elements */
+.badge-dot-matrix {
+  font-family: 'NDot', var(--font-geist-mono), monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(24, 24, 27, 0.75);
+  color: #e4e4e7;
+  backdrop-filter: blur(8px);
+}
+
+.badge-dot-matrix::before {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+/* Editorial Glass & Graphite Card Surfaces */
+.graphite-card {
+  background: rgba(18, 18, 20, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.graphite-card:hover {
+  border-color: rgba(255, 255, 255, 0.22);
+  background: rgba(24, 24, 27, 0.85);
+  box-shadow: 0 0 30px -10px rgba(255, 255, 255, 0.06);
+}
+
+/* Clean Editorial Display Typography */
+.editorial-display {
+  font-family: var(--font-space-grotesk), var(--font-geist-sans), sans-serif;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  font-weight: 800;
+}
+
+.editorial-mono {
+  font-family: var(--font-geist-mono), monospace;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
