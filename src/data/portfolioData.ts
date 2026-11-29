@@ -33,7 +33,7 @@ export const PERSONAL_INFO = {
   headlineDisplay: "BUILDING WHAT'S NEXT.",
   tagline: "Building digital experiences and intelligent systems.",
   shortBio:
-    "I'm a first-year B.Tech AI student and developer, building practical web applications and AI-powered tools.",
+    "Mera naam Yash Murariya hai. I'm a first-year B.Tech AI student and developer, building practical web applications and AI-powered tools.",
   location: "Jaipur, India",
   timezone: "IST (UTC+05:30)",
   status: "Available for new projects & collaborations",
@@ -46,7 +46,7 @@ export const PERSONAL_INFO = {
   narrativeStory: {
     hook: "Code is the foundation. Purpose is the outcome.",
     statement:
-      "I am a first-year B.Tech student in Artificial Intelligence and an independent developer passionate about building practical software and grounded intelligent systems.",
+      "Mera naam Yash Murariya hai. I am a first-year B.Tech student in Artificial Intelligence and an independent developer passionate about building practical software and grounded intelligent systems.",
     paragraphs: [
       "Since starting with Python in 2022, I've gradually explored how software and modern AI can solve practical problems—from building an assistant for small retail stores (RosyBud) to building retrieval pipelines that answer questions with direct citations (Nivaran).",
       "I believe in honest engineering: writing clean code, understanding the fundamentals, and focusing on user utility rather than artificial hype. Whether working with Python, Flask, or Next.js, my goal is to build reliable, purposeful tools that make a real difference.",
