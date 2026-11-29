@@ -124,8 +124,8 @@ export const CASE_STUDIES: CaseStudy[] = [
       architecture: "Modular REST Endpoints, SQLite Ledger Storage, Heuristic Language Handling",
     },
     image: "/images/projects/rosybud-preview.png",
-    githubUrl: undefined,
-    liveUrl: undefined,
+    githubUrl: "https://github.com/yashmurariya-droid/RosyBud",
+    liveUrl: "https://github.com/yashmurariya-droid/RosyBud",
   },
   {
     id: "nivaran",
@@ -178,8 +178,8 @@ export const CASE_STUDIES: CaseStudy[] = [
       architecture: "Model Fallback Flow, Structured JSON Validation, Modular REST Endpoints",
     },
     image: "/images/projects/brandboost-preview.png",
-    githubUrl: undefined,
-    liveUrl: undefined,
+    githubUrl: "https://github.com/yashmurariya-droid/BrandBoost",
+    liveUrl: "https://github.com/yashmurariya-droid/BrandBoost",
   },
 ];
 
