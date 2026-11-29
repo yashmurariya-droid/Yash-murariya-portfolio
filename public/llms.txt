@@ -1,0 +1,28 @@
+# Yash Murariya — AI Engineer & Full-Stack Developer
+
+> Official portfolio of Yash Murariya, a B.Tech AI student and full-stack developer based in Jaipur, India, building practical AI-powered software, RAG workflows, autonomous agents, and modern Next.js web applications.
+
+## Core Pages
+- https://yash-murariya-portfolio.vercel.app
+- https://yash-murariya-portfolio.vercel.app/projects
+
+## Active Projects & Repositories
+- aura-clinic-mx1to5w9: AURA Health & Specialist Clinic | OpenDesign Human Craft | No AI Slop (GitHub: https://github.com/yashmurariya-droid/aura-clinic-mx1to5w9, Live: https://yashmurariya-droid.github.io/aura-clinic-mx1to5w9)
+- test-pages-mx1t8dk3: Software project (GitHub: https://github.com/yashmurariya-droid/test-pages-mx1t8dk3, Live: https://yashmurariya-droid.github.io/test-pages-mx1t8dk3)
+- insta_automatiom: Software project (GitHub: https://github.com/yashmurariya-droid/insta_automatiom)
+- insta-automation: Software project (GitHub: https://github.com/yashmurariya-droid/insta-automation)
+- rosybudappoinmentmanager: Software project (GitHub: https://github.com/yashmurariya-droid/rosybudappoinmentmanager)
+- Yash-murariya-portfolio: My portfolio (GitHub: https://github.com/yashmurariya-droid/Yash-murariya-portfolio, Live: https://yash-murariya-portfolio.vercel.app)
+- skyshot: Software project (GitHub: https://github.com/yashmurariya-droid/skyshot)
+- Nivaran: A fictional scholarship grievance assistance platform powered by grounded RAG. (GitHub: https://github.com/yashmurariya-droid/Nivaran, Live: https://nivaran-three.vercel.app)
+- Student-CSV-Report-Generator: Software project (GitHub: https://github.com/yashmurariya-droid/Student-CSV-Report-Generator)
+- Safe-Student-Marks-Processor: Software project (GitHub: https://github.com/yashmurariya-droid/Safe-Student-Marks-Processor)
+
+## Key Capabilities & Stack
+- AI Engineering: LLM orchestration, RAG pipelines, multi-agent systems, Gemini API, Cloudflare Workers AI
+- Full-Stack Web: Next.js (App Router), React, TypeScript, Tailwind CSS, Node.js, Python
+- Cloud & DevOps: Vercel, Cloudflare Workers, GitHub Actions
+
+## Contact & Profiles
+- Website: https://yash-murariya-portfolio.vercel.app
+- GitHub: https://github.com/yashmurariya-droid

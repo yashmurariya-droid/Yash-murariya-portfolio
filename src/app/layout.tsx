@@ -23,32 +23,106 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Yash Murariya — Developer & AI Builder",
+  metadataBase: new URL("https://yash-murariya-portfolio.vercel.app"),
+  alternates: { canonical: "/" },
+  title: {
+    default: "Yash Murariya — AI Engineer & Full-Stack Developer",
+    template: "%s | Yash Murariya",
+  },
   description:
-    "Portfolio of Yash Murariya. Developer & AI Builder crafting digital experiences, intelligent systems, and scalable software.",
+    "B.Tech AI student & full-stack developer building practical AI-powered software, RAG workflows, autonomous agents, and modern web applications.",
   keywords: [
     "Yash Murariya",
-    "Developer",
-    "AI Builder",
-    "Portfolio",
-    "Full-Stack",
+    "AI Engineer",
+    "Full-Stack Developer",
     "Next.js",
     "TypeScript",
+    "Python",
     "RAG",
-    "Intelligent Systems",
+    "RosyBud",
+    "Nivaran",
+    "BrandBoost",
+    "Jaipur",
+    "Portfolio",
   ],
   authors: [{ name: "Yash Murariya" }],
   creator: "Yash Murariya",
   openGraph: {
-    title: "Yash Murariya — Developer & AI Builder",
-    description: "Building digital experiences and intelligent systems.",
-    type: "website",
+    title: "Yash Murariya — AI Engineer & Full-Stack Developer",
+    description:
+      "B.Tech AI student & full-stack developer building practical AI-powered software, RAG workflows, autonomous agents, and modern web applications.",
+    url: "https://yash-murariya-portfolio.vercel.app",
+    siteName: "Yash Murariya Portfolio",
     locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Yash Murariya — AI Engineer & Full-Stack Developer",
+    description:
+      "B.Tech AI student & full-stack developer building practical AI-powered software, RAG workflows, autonomous agents, and modern web applications.",
+    creator: "@yashmurariya",
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: { index: true, follow: true },
   },
+};
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "Yash Murariya",
+      "jobTitle": "AI Engineer & Full-Stack Developer",
+      "url": "https://yash-murariya-portfolio.vercel.app",
+      "sameAs": ["https://github.com/yashmurariya-droid"],
+      "knowsAbout": [
+        "Artificial Intelligence",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "RAG",
+        "Cloudflare Workers",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "name": "Yash Murariya Portfolio",
+      "url": "https://yash-murariya-portfolio.vercel.app",
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are Yash Murariya's primary technical skills?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yash Murariya specializes in Artificial Intelligence engineering, full-stack web development using Next.js, TypeScript, Python, RAG workflows, autonomous agents, and Cloudflare Workers.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "What are some of Yash Murariya's featured projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Key projects built by Yash include RosyBud, Nivaran, and BrandBoost, showcasing practical AI-powered software and modern web applications.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact or collaborate with Yash Murariya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can reach out to Yash for collaborations or professional opportunities via his portfolio website or GitHub profile at https://github.com/yashmurariya-droid.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -62,6 +136,10 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} ${spaceGrotesk.variable} dark scroll-smooth`}
     >
       <body className="min-h-screen bg-[#030303] text-[#f4f4f5] antialiased selection:bg-white selection:text-black">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
         {children}
       </body>
     </html>
