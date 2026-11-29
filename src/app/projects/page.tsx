@@ -177,7 +177,7 @@ export default function ProjectsPage() {
 
         {/* Footer */}
         <footer className="mt-24 pt-8 border-t border-neutral-900 text-center text-xs text-neutral-500 font-mono">
-          © {new Date().getFullYear()} Yash Murariya. Built with Next.js & Tailwind CSS.
+          © 2025 Yash Murariya. Built with Next.js & Tailwind CSS.
         </footer>
       </div>
     </div>
