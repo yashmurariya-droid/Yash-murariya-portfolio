@@ -125,7 +125,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     },
     image: "/images/projects/rosybud-preview.png",
     githubUrl: "https://github.com/yashmurariya-droid/RosyBud",
-    liveUrl: "https://github.com/yashmurariya-droid/RosyBud",
   },
   {
     id: "nivaran",
@@ -152,7 +151,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     },
     image: "/images/projects/nivaran-preview.png",
     githubUrl: "https://github.com/yashmurariya-droid/Nivaran",
-    liveUrl: "https://github.com/yashmurariya-droid/Nivaran",
   },
   {
     id: "brandboost",
@@ -179,7 +177,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     },
     image: "/images/projects/brandboost-preview.png",
     githubUrl: "https://github.com/yashmurariya-droid/BrandBoost",
-    liveUrl: "https://github.com/yashmurariya-droid/BrandBoost",
   },
 ];
 
