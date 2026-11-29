@@ -29,7 +29,7 @@ export interface PhilosophyStep {
 
 export const PERSONAL_INFO = {
   name: "Yash Murariya",
-  title: "Passionate Full-Stack Engineer and AI Builder",
+  title: "Passionate Developer and AI Builder",
   headlineDisplay: "BUILDING WHAT'S NEXT.",
   tagline: "Building digital experiences and intelligent systems.",
   shortBio:
