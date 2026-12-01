@@ -166,13 +166,13 @@ export const CASE_STUDIES: CaseStudy[] = [
     solution:
       "Built a Campaign Studio with Python (Flask) and Google GenAI SDK, featuring dynamic model fallback handling, structured JSON parsing, and preview templates for social and messaging formats.",
     keyContributions: [
-      "Implemented multi-model fallback chain (Gemini 3.8 Flash to lighter variants) to maintain reliability",
+      "Implemented multi-model fallback chain (Gemini Flash to lighter variants) to maintain reliability",
       "Built JSON sanitization pipeline to extract and validate structured campaign deliverables",
       "Generated cross-channel drafts: primary headlines, Instagram captions, hashtag sets, and WhatsApp broadcasts",
       "Created offline demonstration mode allowing full workflow exploration without external API calls",
     ],
     techStack: {
-      core: ["Python (Flask)", "Google GenAI SDK", "Gemini 3.8 Flash", "JavaScript", "CSS3"],
+      core: ["Python (Flask)", "Google GenAI SDK", "Gemini Flash", "JavaScript", "CSS3"],
       architecture: "Model Fallback Flow, Structured JSON Validation, Modular REST Endpoints",
     },
     image: "/images/projects/brandboost-preview.png",
